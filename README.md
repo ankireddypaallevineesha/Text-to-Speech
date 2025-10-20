@@ -1,4 +1,4 @@
-# -Text-to-Speech-TTS
+# Text-to-Speech
 Text converted into Speech
 # 📢 Text-to-Speech Web App System
 
@@ -41,12 +41,12 @@ The **Text-to-Speech (TTS) Web App System** is a powerful and accessible web app
 ## ⚙️ Installation
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/yourusername/text-to-speech-web-app.git
+git clone https://github.com/ankireddypaallevineesha/Text-to-Speech.git
 ```
 
 ### Step 2: Navigate to the Project Directory
 ```bash
-cd text-to-speech-web-app
+cd Text-to-Speech
 ```
 
 ### Step 3: Install Dependencies
@@ -103,8 +103,8 @@ This project is licensed under the MIT License. Feel free to modify and use it a
 
 ## 📞 Contact
 For any questions or issues, feel free to reach out!
-- **GitHub**: [Your GitHub Profile](https://github.com/yourusername)
-- **Email**: your.email@example.com
+- **GitHub**: https://github.com/ankireddypaallevineesha
+- **Email**: vineeshaa@2468@gmail.com
 
 ---
 
