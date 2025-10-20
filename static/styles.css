@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url('../static/assets/TTS1.jpg'); /* Background image */
+    background-size: cover; /* Cover the entire screen */
+    background-position: center; /* Center the background image */
+    color: #333; /* Default text color */
+    height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+/* Heading styling */
+h1 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 3.5em;
+    font-weight: bold;
+    color: #01080e;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.6);
+    margin-bottom: 20px;
+    text-align: center;
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+}
+
+/* Form container styling */
+form {
+    background: rgba(255, 255, 255, 0.9); /* White background with opacity */
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Soft shadow */
+    width: 400px; /* Fixed width */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center align items */
+}
+
+/* Textarea styling */
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 12px; /* Padding for comfort */
+    font-size: 1em;
+    border: 2px solid #ccc; /* Light gray border */
+    border-radius: 8px;
+    background: #fafafa; /* Light background */
+    color: #333; /* Dark text color */
+    resize: none; /* Disable resizing */
+    margin-bottom: 15px; /* Space below the textarea */
+}
+
+/* Custom file input styling */
+.custom-file-upload {
+    display: inline-block;
+    padding: 12px;
+    margin-bottom: 15px; /* Space below the upload button */
+    background-color: #ff6f61; /* Main button color */
+    color: #fff; /* Button text color */
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer; /* Pointer on hover */
+    text-align: center; /* Center the text */
+    width: 100%; /* Full width */
+    transition: background-color 0.3s ease, transform 0.2s; /* Animation effects */
+}
+
+.custom-file-upload:hover {
+    background-color: #ff4757; /* Darker on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+/* File name display styling */
+.file-name {
+    color: #555; /* Dark gray for visibility */
+    font-size: 1em;
+    margin-bottom: 15px; /* Space below the file name */
+}
+
+/* Button styling */
+button {
+    width: 100%; /* Full width */
+    padding: 12px; /* Comfortable padding */
+    margin-top: 10px; /* Space above the button */
+    background-color: #ff6f61; /* Button background */
+    color: #fff; /* Button text color */
+    font-size: 1.2em; /* Font size */
+    font-weight: bold; /* Bold text */
+    border: none; /* No border */
+    border-radius: 8px; /* Rounded corners */
+    cursor: pointer; /* Pointer on hover */
+    transition: background-color 0.3s ease, transform 0.2s; /* Animation effects */
+}
+
+button:hover {
+    background-color: #ff4757; /* Darker on hover */
+    transform: translateY(-2px); /* Lift effect */
+}
